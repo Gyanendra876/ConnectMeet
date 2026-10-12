@@ -9,7 +9,7 @@ ConnectMeet is a full-stack real-time video conferencing application built using
 🔹 Backend API: https://connectmeet-server.onrender.com
 
 
-✨ Features
+✨ Feature
 
 🔐 JWT-based Authentication (Login / Signup)
 
